@@ -1,0 +1,7 @@
+name: PortableShulker
+version: '${version}'
+description: 'Open and edit a held shulker box with right-click in Adventure mode.'
+
+main: com.eastcompany.eastsub.portableShulker.PortableShulker
+api-version: '26.3'
+load: POSTWORLD
